@@ -4,6 +4,8 @@
 
 在 Geyser 向基岩客户端转发聊天时，把带 RGB 色值的字符替换为资源包的彩色字形。扩展为字形使用中性的白色色码，并直接按贴图 RGB 选色。默认覆盖 ASCII 可见字符，空格和其它未收录的字符沿用正常文本。
 
+<img width="2560" height="1400" alt="image" src="https://github.com/user-attachments/assets/93e737da-63aa-4302-a812-48bd0652efde" />
+
 ## 安装
 
 1. 把项目根目录的 `HexGlyph.jar` 放到 Geyser 的 `extensions` 目录。
