@@ -4,6 +4,9 @@ English | [简体中文](README_ZHCN.md)
 
 HexGlyph is a Geyser extension that brings a larger chat color palette to Bedrock Edition. It replaces eligible characters in RGB-colored Java chat with precolored glyphs from a Bedrock resource pack. Each glyph uses the texture color closest to the requested RGB value. Spaces and characters outside the pack's character set use normal text rendering.
 
+<img width="2560" height="1400" alt="image" src="https://github.com/user-attachments/assets/3e69b210-2679-4342-9936-b2ebb26f16c7" />
+
+
 ## Installation
 
 1. Copy `HexGlyph.jar` into your Geyser `extensions` directory.
